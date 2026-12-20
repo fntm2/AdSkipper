@@ -1,0 +1,2 @@
+# AdSkipper
+skip youtube ads
